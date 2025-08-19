@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | Inventory Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Inventory Management System</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="suppliers.html">Suppliers</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="purchases.html">Purchases</a></li>
+        <li><a href="reports.html" class="active">Reports</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Low Stock Report -->
+    <section class="table-section">
+      <h2>Low Stock Report</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Stock</th>
+            <th>Reorder Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sugar</td>
+            <td>5</td>
+            <td>20</td>
+          </tr>
+          <tr>
+            <td>Oil</td>
+            <td>3</td>
+            <td>15</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Top Sales Report -->
+    <section class="table-section">
+      <h2>Top Sales Report</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Total Quantity Sold</th>
+            <th>Total Sales (₹)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Milk</td>
+            <td>250</td>
+            <td>₹12,500</td>
+          </tr>
+          <tr>
+            <td>Rice</td>
+            <td>120</td>
+            <td>₹8,400</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Monthly Purchases Report -->
+    <section class="table-section">
+      <h2>Monthly Purchases Report</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Total Purchases (₹)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>July 2025</td>
+            <td>₹18,000</td>
+          </tr>
+          <tr>
+            <td>August 2025</td>
+            <td>₹25,500</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Inventory Management System | Team Project</p>
+  </footer>
+</body>
+</html>

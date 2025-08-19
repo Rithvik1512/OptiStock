@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suppliers | Inventory Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Inventory Management System</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="suppliers.html" class="active">Suppliers</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="purchases.html">Purchases</a></li>
+        <li><a href="reports.html">Reports</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Supplier Form -->
+    <section class="form-section">
+      <h2>Add New Supplier</h2>
+      <form class="supplier-form">
+        <label for="sname">Supplier Name</label>
+        <input type="text" id="sname" name="sname" placeholder="Enter supplier name" required>
+
+        <label for="contact">Contact Info</label>
+        <input type="text" id="contact" name="contact" placeholder="Phone / Email" required>
+
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" placeholder="Supplier address">
+
+        <button type="submit" class="btn">Add Supplier</button>
+      </form>
+    </section>
+
+    <!-- Supplier Table -->
+    <section class="table-section">
+      <h2>Supplier List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Supplier ID</th>
+            <th>Name</th>
+            <th>Contact Info</th>
+            <th>Address</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>201</td>
+            <td>ABC Suppliers</td>
+            <td>abc@gmail.com | 9876543210</td>
+            <td>Hyderabad</td>
+          </tr>
+          <tr>
+            <td>202</td>
+            <td>XYZ Distributors</td>
+            <td>xyz@gmail.com | 9876500000</td>
+            <td>Bangalore</td>
+          </tr>
+          <!-- More rows will be added dynamically -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Inventory Management System | Team Project</p>
+  </footer>
+</body>
+</html>
